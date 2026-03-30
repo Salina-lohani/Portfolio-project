@@ -1,0 +1,134 @@
+*
+        {
+            margin: auto;
+            padding: 0;
+            box-sizing: content-box;
+        }
+        a
+        {
+            text-decoration: none;
+        }
+        ul{
+            list-style: none;
+            
+        }
+        body{
+             margin:0;
+        }
+
+         .navbar{
+            background-color:#a3afff;
+            padding:5px 10px;   
+            text-align:left;  
+
+        }
+
+        .navbar a{
+            color:rgb(0, 0, 0);
+            text-decoration:none;
+            padding:8px 12px;  
+            font-size:14px;
+            list-style: none;
+   
+        }
+
+        .navbar a:hover{
+            background-color:rgb(65, 49, 20);
+            color:rgb(237, 199, 199);
+            text-align: right;
+            display: flex;
+            margin-left: auto;
+        }
+
+
+        ul
+        {
+        list-style: none;
+        }
+        header
+        {
+            background: rgb(248, 244, 245);
+            color: rgb(33, 44, 37);
+        }
+        html{
+           scroll-behavior: smooth;
+        }
+        .con
+        {
+            width: 1200px;
+            
+        }
+        .flex
+        {
+            display: flex;
+            justify-content: space-between;
+            gap: 20px;
+            /* margin-left: auto; */
+        }
+        .bi
+        {
+            color: black;
+        }
+        .w-100
+        {
+            width: 150px;
+            height: 150px;
+            border-radius: 50%;
+            object-fit: cover;
+            
+            
+        }
+        .main
+        {
+            padding: 20px;
+            font-size: 24px;
+            align-items: center;
+            
+        }
+        .main li
+        {
+            
+            padding: 15px;
+            margin: 0 50px;
+        }
+        .about
+        {
+            padding: 20px;
+            margin: 30px;
+        }
+        .aboutme
+        {
+            text-align: center;
+            padding: 20px;
+            
+        }
+        .size
+        {
+            font-size: 20px;
+            padding: 30px 60px;
+        }
+        .btn
+        {
+            background: rgb(235, 249, 251);
+            padding: 15px;
+            margin: 20px;
+        }
+        footer
+        {
+            background: rgb(238, 231, 245);
+            height: 100px;
+        }
+        .copyright
+        {
+            background: rgb(247, 195, 203);
+            padding: 20px;
+            align-items: center;
+        }
+        .box
+        {
+            border: 2px rgb(245, 227, 147) solid;
+            padding: 50px;
+            margin: 30px ;
+            width: 50%;
+            text-align: center;
+        }
